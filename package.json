@@ -23,7 +23,7 @@
     "heic2any": "^0.0.4",
     "html-to-image": "^1.11.13",
     "jszip": "^3.10.1",
-    "mammoth": "^1.12.1",
+    "mammoth": "^1.12.3",
     "mediabunny": "^1.55.2",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.2.108",
